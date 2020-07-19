@@ -1,0 +1,1 @@
+<p align="center"><b>&copy; 2020 - Pocket Inc.</b></p>
