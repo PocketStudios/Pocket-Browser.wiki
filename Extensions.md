@@ -10,3 +10,6 @@ __Pocket Browser v1.5+__ implemented Custom Extensions feature for a better cust
 6. Go to the extracted extension folder.
 7. Select the "extension.json" file.
 8. Click "Add".
+## Developing Extensions:
+To create your own extension, you need to learn JavaScript.
+Check [Official API Wiki](https://ahmadhrb.gitbook.io/pocket-extensions) for more info!
