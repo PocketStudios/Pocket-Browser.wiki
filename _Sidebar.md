@@ -1,4 +1,4 @@
 ## Links:
-Browser Website: https://pocket-inc.ml/browser
-API Reference: https://ahmadhrb.gitbook.com/pocket-extensions
-Donate: https://pocket-inc.ml/donate
+Browser Website: [here](https://pocket-inc.ml/browser)<br>
+API Reference: [here](https://ahmadhrb.gitbook.com/pocket-extensions)<br>
+Donate: [here](https://pocket-inc.ml/donate)
